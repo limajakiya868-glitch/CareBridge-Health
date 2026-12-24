@@ -1,0 +1,6 @@
+[
+  { "id": 1, "title": "Primary care", "category": "Care", "text": "Regular checkups and advice for the whole family." },
+  { "id": 2, "title": "Vaccination", "category": "Care", "text": "Seasonal and routine vaccines for all ages." },
+  { "id": 3, "title": "Prescription refill", "category": "Pharmacy", "text": "Order refills and collect them quickly." },
+  { "id": 4, "title": "Family plan", "category": "Insurance", "text": "Coverage that helps your family manage costs." }
+]

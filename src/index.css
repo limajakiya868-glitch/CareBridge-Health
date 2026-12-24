@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap");
+
+:root { --accent: #00796b; --topbar: #262626; --soft: #f3f9f8; }
+body {
+  font-family: "Inter", sans-serif;
+  background: #fff;
+  color: #263238;
+  line-height: 1.65;
+  --bs-link-color-rgb: 0, 121, 107;
+  --bs-link-hover-color-rgb: 0, 90, 80;
+}
+h1, h2, h3, h4 { font-weight: 300; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2rem, 4vw, 3rem); }
+
+.topbar { background: var(--topbar); font-size: 0.82rem; }
+.topbar a, .site-footer a { color: #fff; text-decoration: none; }
+.topbar a:hover, .site-footer a:hover { text-decoration: underline; }
+
+.navbar { position: sticky; top: 0; z-index: 1020; padding: 0.9rem 0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06); }
+.brand { color: var(--accent) !important; font-weight: 600; }
+.nav-link { font-weight: 500; margin: 0 0.25rem; }
+.nav-link:hover, .nav-link.show { color: var(--accent) !important; }
+.dropdown-menu { border: 0; border-radius: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); }
+.dropdown-item:active { background: var(--accent); }
+
+.card { border: 0; border-radius: 20px; overflow: hidden;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08); }
+.card a:not(.btn) { font-weight: 600; text-decoration: none; }
+
+.btn { border-radius: 10px; padding: 0.6rem 1.3rem; font-weight: 500; }
+.btn-accent, .btn-accent:hover, .btn-accent:focus-visible, .btn-accent:active {
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #fff !important;
+}
+.btn-accent:hover { filter: brightness(0.9); }
+
+.form-control { border-radius: 10px; padding: 0.6rem 0.9rem; }
+.form-control:focus { border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(0, 121, 107, 0.2); }
+
+.nav-tabs .nav-link { color: #455a64; border: 0; border-bottom: 3px solid transparent; }
+.nav-tabs .nav-link.active { color: var(--accent); border-bottom-color: var(--accent); }
+.pagination { --bs-pagination-active-bg: var(--accent);
+  --bs-pagination-active-border-color: var(--accent); }
+
+.overlay-section { min-height: 520px; display: flex; align-items: flex-end;
+  padding: 3rem 0; background-color: var(--soft);
+  background-size: cover; background-position: center; }
+.overlay-section + .overlay-section { margin-top: 1.5rem; }
+.overlay-card { max-width: 440px; }
+
+img, video { max-width: 100%; }
+.card-img-top { height: 320px; object-fit: cover; }
+.site-footer { background: #000; color: #fff; margin-top: 3rem; }
