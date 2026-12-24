@@ -15,7 +15,7 @@ export default function StorySection() {
             {open ? "Hide transcript" : "Show transcript"}
           </Button>
           <Collapse in={open}>
-            <div><p>Our care team listens first, then helps each patient plan the next step.</p></div>
+            <div><p>Our care team listens first, then helps .</p></div>
           </Collapse>
         </Col>
         <Col md={6}>
