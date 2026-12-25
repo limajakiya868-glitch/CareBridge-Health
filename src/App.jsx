@@ -1,9 +1,11 @@
+import Impact from "./pages/Impact.jsx";
+import QuitTobacco from "./pages/QuitTobacco.jsx";
 import { Routes, Route } from "react-router-dom";
 import Layout from "./components/layout/Layout.jsx";
 import Home from "./pages/Home.jsx";
 import { Services, ServiceDetails } from "./pages/Services.jsx";
 import { News, NewsDetails } from "./pages/News.jsx";
-import { About, Impact, QuitTobacco, NotFound } from "./pages/Info.jsx";
+import { About, NotFound } from "./pages/Info.jsx";
 import { Careers, Investors, Contact } from "./pages/Forms.jsx";
 
 export default function App() {
@@ -16,7 +18,7 @@ export default function App() {
         <Route path="/services/:id" element={<ServiceDetails />} />
         <Route path="/news" element={<News />} />
         <Route path="/news/:id" element={<NewsDetails />} />
-        <Route path="/impact" element={<Impact />} />
+        <Route path="/impact/:slug?" element={<Impact />} />
         <Route path="/quit-tobacco" element={<QuitTobacco />} />
         <Route path="/careers" element={<Careers />} />
         <Route path="/investors" element={<Investors />} />

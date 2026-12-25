@@ -54,3 +54,38 @@ h1 { font-size: clamp(2rem, 4vw, 3rem); }
 img, video { max-width: 100%; }
 .card-img-top { height: 320px; object-fit: cover; }
 .site-footer { background: #000; color: #fff; margin-top: 3rem; }
+
+/* Navbar like the reference */
+.navbar-nav.me-auto { margin-left: auto; }
+.navbar input[type="search"] { border-radius: 50rem; min-width: 240px; }
+
+/* Quitting Tobacco page */
+.quit-title { font-size: clamp(2.4rem, 5vw, 4.5rem); color: #000; }
+.quit-hero { width: 100%; height: 560px; object-fit: cover; display: block; }
+.quit-circle { width: 260px; height: 260px; object-fit: cover; }
+.quit-mark { color: var(--accent); font-size: 4rem; line-height: 1; }
+.stat-big { font-size: clamp(4rem, 12vw, 9rem); line-height: 1.1; color: #000; }
+.stat { font-size: clamp(3rem, 7vw, 5rem); line-height: 1.1; color: #000; }
+.quit-sources { background: #f4f4f4; font-size: 0.9rem; }
+
+/* Impact mega menu and pages */
+@media (min-width: 992px) {
+  .navbar .mega { position: static; }
+  .navbar .mega .dropdown-menu { left: 0; right: 0; border-radius: 0; }
+}
+.mega-img { width: 280px; height: 280px; object-fit: cover; border-radius: 50%; }
+.mega-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); align-content: start; gap: 1rem; }
+.mega-links .dropdown-item { font-size: 1.25rem; font-weight: 600; white-space: normal; }
+.impact-tab { flex: 1 0 auto; text-align: center; padding: 1rem 1.5rem; border-radius: 24px;
+  background: #f2f2f2; color: var(--accent); font-weight: 600; text-decoration: none; }
+.impact-tab.active { background: var(--accent); color: #fff; }
+.impact-banner { height: 300px; background-size: cover; background-position: center; }
+.impact-title { max-width: 800px; margin: -90px auto 0; }
+.impact-title h1 { color: var(--accent); font-weight: 600; }
+.impact-section { scroll-margin-top: 100px; }
+.toc { position: sticky; top: 110px; border-left: 4px solid #ddd; padding-left: 1rem; }
+.toc a { display: block; margin-bottom: 0.8rem; color: inherit; text-decoration: none; }
+.impact-stat { border-radius: 20px; padding: 2rem; height: 100%; font-size: 1.2rem; }
+.impact-stat b { display: block; font-size: 4rem; }
+.impact-stat.light { background: #d8efec; color: #004d40; }
+.impact-stat.dark { background: #004d40; color: #fff; }

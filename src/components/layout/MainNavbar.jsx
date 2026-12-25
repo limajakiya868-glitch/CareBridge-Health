@@ -6,7 +6,12 @@ const menus = [
   { title: "About", links: [["Company overview", "/about"], ["Careers", "/careers"]] },
   { title: "Services", links: [["All services", "/services"]] },
   { title: "News", links: [["All news", "/news"]] },
-  { title: "Impact", links: [["Our impact", "/impact"], ["Investors", "/investors"]] },
+];
+
+const impact = [
+  ["Impact", "/impact"], ["Healthy Planet", "/impact/planet"],
+  ["Healthy People", "/impact/people"], ["Healthy Business", "/impact/business"],
+  ["Healthy Community", "/impact/community"], ["Reporting and Governance", "/impact/reporting"],
 ];
 
 export default function MainNavbar() {
@@ -28,15 +33,26 @@ export default function MainNavbar() {
             {menus.map((menu) => (
               <NavDropdown key={menu.title} title={menu.title} id={`menu-${menu.title}`}>
                 {menu.links.map(([label, to]) => (
-                  <NavDropdown.Item key={to} as={Link} to={to} eventKey={to}>
-                    {label}
-                  </NavDropdown.Item>
+                  <NavDropdown.Item key={to} as={Link} to={to} eventKey={to}>{label}</NavDropdown.Item>
                 ))}
               </NavDropdown>
             ))}
-            <Nav.Link as={Link} to="/quit-tobacco" eventKey="/quit-tobacco">
-              Quitting Tobacco
-            </Nav.Link>
+            <NavDropdown title="Impact" id="menu-impact" className="mega">
+              <Container className="py-4">
+                <div className="row g-4">
+                  <div className="col-lg-4 d-none d-lg-block">
+                    <img src="/images/happening.jpg" alt="Community health team" className="mega-img" />
+                    <p className="mt-3 mb-0">Find out how we support people, communities, business and the planet.</p>
+                  </div>
+                  <div className="col-lg-8 mega-links">
+                    {impact.map(([label, to]) => (
+                      <NavDropdown.Item key={to} as={Link} to={to} eventKey={to}>{label}</NavDropdown.Item>
+                    ))}
+                  </div>
+                </div>
+              </Container>
+            </NavDropdown>
+            <Nav.Link as={Link} to="/quit-tobacco" eventKey="/quit-tobacco">Quitting Tobacco</Nav.Link>
           </Nav>
           <Form role="search" onSubmit={handleSearch}>
             <Form.Control type="search" placeholder="Search news" aria-label="Search news"
