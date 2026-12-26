@@ -1,7 +1,11 @@
 [
-  { "id": 1, "title": "CareBridge expands community care", "date": "Dec 22, 2026", "text": "More neighborhoods can now reach basic health support." },
-  { "id": 2, "title": "Free blood pressure checks this winter", "date": "Dec 18, 2026", "text": "Visit a demo clinic for a free check." },
-  { "id": 3, "title": "How to stay active in cold weather", "date": "Dec 12, 2026", "text": "Short indoor walks and stretching can help." },
-  { "id": 4, "title": "New online pharmacy refill service", "date": "Dec 5, 2026", "text": "Refills can now be requested online." },
-  { "id": 5, "title": "Mental wellness tips for families", "date": "Nov 28, 2026", "text": "Talk openly, rest well and ask for help." }
+ {"id":1,"type":"press","title":"CareBridge expands community care","date":"Dec 22, 2026","category":"Company","topic":"Community","image":"news","text":"CareBridge is bringing basic health support to more neighborhoods. Local teams will offer checkups, advice and referrals."},
+ {"id":2,"type":"press","title":"Free blood pressure checks this winter","date":"Dec 18, 2026","category":"Events","topic":"Prevention","image":"health","text":"Demo clinics will offer free blood pressure checks. Staff will explain the reading and suggest next steps."},
+ {"id":3,"type":"insight","title":"How to stay active in cold weather","date":"Dec 12, 2026","category":"Health tips","topic":"Wellness","image":"growth","text":"Short indoor walks and gentle stretching can help. Ask a doctor before starting a new routine if you have a health condition."},
+ {"id":4,"type":"press","title":"New online pharmacy refill service","date":"Dec 5, 2026","category":"Company","topic":"Pharmacy","image":"pharmacy","text":"Customers can now request refills online and collect them when ready."},
+ {"id":5,"type":"insight","title":"Mental wellness tips for families","date":"Nov 28, 2026","category":"Health tips","topic":"Wellness","image":"insurance","text":"Talk openly, rest well and ask for help when stress feels hard to manage."},
+ {"id":6,"type":"press","title":"Community health day brings care closer","date":"Nov 15, 2026","category":"Events","topic":"Community","image":"happening","text":"Families joined health talks and basic screenings at our demo community day."},
+ {"id":7,"type":"insight","title":"Digital tools that support better care","date":"Oct 20, 2026","category":"Innovation","topic":"Technology","image":"newsletter","text":"Online booking and reminders can help patients stay on track with visits."},
+ {"id":8,"type":"press","title":"Pharmacists guide safe medicine use","date":"Dec 10, 2025","category":"Company","topic":"Pharmacy","image":"prescription","text":"Pharmacists are helping customers understand labels and ask the right questions."},
+ {"id":9,"type":"insight","title":"Research that improves everyday health","date":"Aug 8, 2025","category":"Innovation","topic":"Technology","image":"invest","text":"Good research helps care teams learn what works and improve services."}
 ]
